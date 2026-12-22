@@ -1,5 +1,7 @@
 💫 About Me:
-👋 About Me<br><br>I'm a passionate Software Developer and student at the Namibia University of Science and Technology (NUST), with a strong interest in software engineering, web development, databases and artificial intelligence.<br><br>- 💻 Passionate about building innovative software solutions that solve real-world problems.<br>- 🚀 Currently building **NamiWorks**, a Namibian digital services marketplace.<br>- 🛠️ Experienced with Python, JavaScript, TypeScript, React, SQL and Supabase.<br>- 🗄️ Interested in database design, management and optimisation.<br>- 🌱 Continuously learning new technologies and improving my development skills.<br>- 🌍 Aspiring to contribute to digital transformation in Africa.<br>- 🤝 Open to collaborations, internships and remote development opportunities.<br>- 🏀 Outside of coding, I enjoy basketball, music and exploring new business ideas.<br><br>### 🧰 Tech Stack<br>`Python` · `JavaScript` · `TypeScript` · `React` · `HTML` · `CSS` · `SQL` · `Supabase` · `Git` · `GitHub`<br><br>### ⚡ My Philosophy<br>Build. Learn. Innovate. Repeat.
+👋 About Me<br><br>I'm a passionate Software Developer and student at the Namibia University of Science and Technology (NUST), with a strong interest in software engineering, web development, databases and artificial intelligence.<br><br>- 💻 Passionate about building innovative software solutions that solve real-world problems.<br>- 🚀 Currently building **NamiWorks**, a Namibian digital services marketplace.<br>- 🛠️ Experienced with Python, JavaScript, TypeScript, React, SQL and Supabase.<br>- 🗄️ Interested in database design, management and optimisation.<br>- 🌱 Continuously learning new technologies and improving my development skills.<br>- 🌍 Aspiring to contribute to digital transformation in Africa.<br>- 🤝 Open to collaborations, internships and remote development opportunities.<br>- 🏀 Outside of coding, I enjoy basketball, music and exploring new business ideas.<br><br>
+🧰 Tech Stack<br>`Python` · `JavaScript` · `TypeScript` · `React` · `HTML` · `CSS` · `SQL` · `Supabase` · `Git` · `GitHub`<br><br>
+⚡ My Philosophy<br>Build. Learn. Innovate. Repeat.
 
 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/d.3nn3.s) 
@@ -14,7 +16,7 @@
 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Onmyway19&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
+✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ---
